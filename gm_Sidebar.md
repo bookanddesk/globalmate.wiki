@@ -8,3 +8,4 @@
 * [用户注销](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E6%B3%A8%E9%94%80%E6%8E%A5%E5%8F%A3)
 
 ## "我需要"相关接口
+* ['代购'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E4%BB%A3%E8%B4%AD'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
