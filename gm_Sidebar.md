@@ -13,3 +13,4 @@
 * ['陪伴'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E9%99%AA%E4%BC%B4'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
 * ['清关'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E6%B8%85%E5%85%B3'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
 * ['学习互助'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E5%AD%A6%E4%B9%A0%E4%BA%92%E5%8A%A9'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
+* ['其他'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E5%85%B6%E4%BB%96'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
