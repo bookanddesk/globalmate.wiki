@@ -21,3 +21,7 @@
 * [新增可提供服务](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%96%B0%E5%A2%9E%E6%8E%A5%E5%8F%A3)
 * [更新可提供服务](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%9B%B4%E6%96%B0%E6%8E%A5%E5%8F%A3)
 * [查看可提供服务](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
+* [查看sos列表](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%9F%A5%E7%9C%8Bsos)
+* [查看我的有效帮助服务](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%9F%A5%E7%9C%8B%E6%88%91%E7%9A%84%E6%9C%89%E6%95%88%E5%B8%AE%E5%8A%A9%E6%9C%8D%E5%8A%A1)
+* [帮助动作接口](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E5%B8%AE%E5%8A%A9%E5%8A%A8%E4%BD%9C%E6%8E%A5%E5%8F%A3)
+
