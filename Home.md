@@ -6,6 +6,8 @@
 * [更新用户](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E6%9B%B4%E6%96%B0%E6%8E%A5%E5%8F%A3)
 * [用户登录](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E7%99%BB%E5%BD%95%E6%8E%A5%E5%8F%A3)
 * [用户注销](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E6%B3%A8%E9%94%80%E6%8E%A5%E5%8F%A3)
+* [用户信息查询](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2)
+* [已注册学校查询](https://github.com/bookanddesk/globalmate/wiki/%E5%B7%B2%E6%B3%A8%E5%86%8C%E5%AD%A6%E6%A0%A1%E6%9F%A5%E8%AF%A2)
 
 ## "我需要"相关接口
 * ['代购'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E4%BB%A3%E8%B4%AD'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
