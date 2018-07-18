@@ -16,6 +16,7 @@
 * ['其他'提交接口](https://github.com/bookanddesk/globalmate/wiki/'%E5%85%B6%E4%BB%96'%E6%8F%90%E4%BA%A4%E6%8E%A5%E5%8F%A3)
 * ['我需要'状态更新接口](https://github.com/bookanddesk/globalmate/wiki/%E6%9B%B4%E6%96%B0%22%E6%88%91%E9%9C%80%E6%B1%82%22%E7%8A%B6%E6%80%81%E6%8E%A5%E5%8F%A3)
 * ['需要'查询接口](https://github.com/bookanddesk/globalmate/wiki/'%E9%9C%80%E8%A6%81'%E6%9F%A5%E8%AF%A2%E6%8E%A5%E5%8F%A3)
+* ['需求'匹配的帮助查询接口](https://github.com/bookanddesk/globalmate/wiki/%E9%9C%80%E6%B1%82-%E6%9F%A5%E8%AF%A2%E5%8C%B9%E9%85%8D)
 
 ## "我提供"相关接口
 * [新增可提供服务](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%96%B0%E5%A2%9E%E6%8E%A5%E5%8F%A3)
@@ -24,4 +25,15 @@
 * [查看sos列表](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%9F%A5%E7%9C%8Bsos)
 * [查看我的有效帮助服务](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E6%9F%A5%E7%9C%8B%E6%88%91%E7%9A%84%E6%9C%89%E6%95%88%E5%B8%AE%E5%8A%A9%E6%9C%8D%E5%8A%A1)
 * [帮助动作接口](https://github.com/bookanddesk/globalmate/wiki/%E5%B8%AE%E5%8A%A9-%E5%B8%AE%E5%8A%A9%E5%8A%A8%E4%BD%9C%E6%8E%A5%E5%8F%A3)
+
+## "评价"相关接口
+* [新增评价](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E6%96%B0%E5%A2%9E)
+* [更新评价](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E6%9B%B4%E6%96%B0)
+* [查看评价](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E6%9F%A5%E8%AF%A2)
+* [新增平台建议](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E5%AF%B9%E5%B9%B3%E5%8F%B0%E7%9A%84%E5%BB%BA%E8%AE%AE)
+
+## "组织"相关接口
+* [新增组织](https://github.com/bookanddesk/globalmate/wiki/%E7%BB%84%E7%BB%87-%E6%96%B0%E5%A2%9E)
+* [查看组织](https://github.com/bookanddesk/globalmate/wiki/%E7%BB%84%E7%BB%87-%E6%9F%A5%E8%AF%A2)
+* [加入组织](https://github.com/bookanddesk/globalmate/wiki/%E7%BB%84%E7%BB%87-%E5%8A%A0%E5%85%A5)
 
