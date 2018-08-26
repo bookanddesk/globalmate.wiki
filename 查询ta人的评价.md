@@ -17,7 +17,7 @@
 
 | 参数名            | 必须      | 默认值| 说明 |
 | - | :-: | -: |-: | 
-|userId| 是|   false | 目标用户id| 
+|userId| 是|    | 目标用户id| 
 |acquired| 否|   true | 是否获取对ta的评价| 
 
 
