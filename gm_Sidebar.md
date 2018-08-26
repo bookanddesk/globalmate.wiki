@@ -48,6 +48,9 @@
 * [更新评价](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E6%9B%B4%E6%96%B0)
 * [查看评价](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E6%9F%A5%E8%AF%A2)
 * [新增平台建议](https://github.com/bookanddesk/globalmate/wiki/%E8%AF%84%E4%BB%B7-%E5%AF%B9%E5%B9%B3%E5%8F%B0%E7%9A%84%E5%BB%BA%E8%AE%AE)
+* [查询他人评价](https://github.com/bookanddesk/globalmate/wiki/%E6%9F%A5%E8%AF%A2ta%E4%BA%BA%E7%9A%84%E8%AF%84%E4%BB%B7)
+
+
 
 ## "组织"相关接口
 * [新增组织](https://github.com/bookanddesk/globalmate/wiki/%E7%BB%84%E7%BB%87-%E6%96%B0%E5%A2%9E)
