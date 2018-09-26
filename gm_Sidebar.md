@@ -15,6 +15,7 @@
 * [城市下拉查询包含首字母](https://github.com/bookanddesk/globalmate/wiki/%E5%9F%8E%E5%B8%82%E4%B8%8B%E6%8B%89%E5%AD%97%E6%AE%B5%E6%9F%A5%E8%AF%A2-%E5%8C%85%E5%90%AB%E9%A6%96%E5%AD%97%E6%AF%8D)
 * [添加好友](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E6%B7%BB%E5%8A%A0%E5%A5%BD%E5%8F%8B)
 * [查询好友](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E6%9F%A5%E8%AF%A2%E5%A5%BD%E5%8F%8B)
+* [判断好友](https://github.com/bookanddesk/globalmate/wiki/%E5%88%A4%E6%96%AD%E5%A5%BD%E5%8F%8B)
 * [查询所有用户信息](https://github.com/bookanddesk/globalmate/wiki/%E6%9F%A5%E8%AF%A2%E6%89%80%E6%9C%89%E7%94%A8%E6%88%B7%E4%BF%A1%E6%81%AF)
 
 
