@@ -20,8 +20,9 @@
 |toUserId| 是|   |目标用户id| 
 |needId| 否|   |需求id| 
 |toChartId| 是|   || 
-|msgInfo| 否|   || 
+|msgInfo| 否|   |未读消息信息| 
 |msgCount| 否|   |未读消息数| 
+|fromDetail| 否|  true || 
 
 
 
