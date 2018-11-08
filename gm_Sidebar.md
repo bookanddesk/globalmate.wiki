@@ -65,3 +65,5 @@
 * [认证信息更新](https://github.com/bookanddesk/globalmate/wiki/%E7%94%A8%E6%88%B7-%E8%AE%A4%E8%AF%81%E4%BF%A1%E6%81%AF%E6%9B%B4%E6%96%B0)
 * [认证邮箱验证码](https://github.com/bookanddesk/globalmate/wiki/%E8%AE%A4%E8%AF%81-%E9%82%AE%E7%AE%B1%E9%AA%8C%E8%AF%81%E7%A0%81)
 
+## "消息"相关接口
+* [im未读模板消息](https://github.com/bookanddesk/globalmate/wiki/%E8%AE%A4%E8%AF%81-%E9%82%AE%E7%AE%B1%E9%AA%8C%E8%AF%81%E7%A0%81)
