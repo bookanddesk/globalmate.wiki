@@ -33,6 +33,8 @@
 * ['需求'匹配的帮助查询接口](https://github.com/bookanddesk/globalmate/wiki/%E9%9C%80%E6%B1%82-%E6%9F%A5%E8%AF%A2%E5%8C%B9%E9%85%8D)
 * ['需求'模糊查询接口](https://github.com/bookanddesk/globalmate/wiki/%E9%9C%80%E6%B1%82%E6%A8%A1%E7%B3%8A%E6%9F%A5%E8%AF%A2)
 * ['需求'通用新增接口](https://github.com/bookanddesk/globalmate/wiki/%E9%80%9A%E7%94%A8%E9%9C%80%E6%B1%82%E6%96%B0%E5%A2%9E%E6%8E%A5%E5%8F%A3)
+* ['需求'删除接口](https://github.com/bookanddesk/globalmate/wiki/%E9%9C%80%E6%B1%82-%E5%88%A0%E9%99%A4%E6%8E%A5%E5%8F%A3)
+
 
 
 
