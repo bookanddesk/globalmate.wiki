@@ -69,3 +69,4 @@
 
 ## "消息"相关接口
 * [im未读模板消息](https://github.com/bookanddesk/globalmate/wiki/%E6%B6%88%E6%81%AF-%E5%8F%91%E9%80%81im%E6%9C%AA%E8%AF%BB%E6%A8%A1%E6%9D%BF%E6%B6%88%E6%81%AF%E6%8F%90%E9%86%92)
+* [新增、更新im事件聊天记录](https://github.com/bookanddesk/globalmate/wiki/%E6%96%B0%E5%A2%9E-%E6%9B%B4%E6%96%B0-%E4%BA%8B%E4%BB%B6im%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95)
