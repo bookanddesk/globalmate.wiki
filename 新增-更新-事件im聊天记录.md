@@ -1,8 +1,8 @@
 
 **1.功能说明**
 
-       新增事件im聊天记录，根据needId，imChatId，uChatTargetId判断，若记录已存在则更新记录
-在选择去帮助时触发
+       新增事件im聊天记录，在选择去帮助时触发，根据needId，imChatId，uChatTargetId判断，若记录已存在则更新记录
+
 
 **2.地址**
 
