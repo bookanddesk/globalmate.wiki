@@ -2,6 +2,7 @@
 **1.功能说明**
 
        新增事件im聊天记录，根据needId，imChatId，uChatTargetId判断，若记录已存在则更新记录
+在选择去帮助时触发
 
 **2.地址**
 
@@ -17,11 +18,11 @@
 | - | :-: | -: |-: | 
 |id| 否|   |记录id| 
 |needId| 是|   |需求id| 
-|uNeedId| 否|  当前人id |需求人id| 
-|uNeedName| 否|  当前人姓名 |需求人姓名| 
-|imChatId| 是|   |im消息id| 
-|uChatTargetId|是|   |聊天对象id| 
-|uChatTargetName| 否|   |聊天对象姓名| 
+|uNeedId| 否|   |需求人id| 
+|uNeedName| 否|   |需求人姓名| 
+|imChatId| 否|   |im会话id| 
+|uChatTargetId|否| 当前人id  |聊天发起者id| 
+|uChatTargetName| 否|  当前人姓名 |聊天发起者姓名| 
 |imChatCreateTime| 否|  true |聊天创建时间| 
 |imChatModifyTime| 否|  true |聊天更新时间| 
 
